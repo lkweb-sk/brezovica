@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obec do vrecka - Brezovica 2025</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto space-y-6">
+        
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row justify-between items-start md:items-center bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-900">Brezovica</h1>
+                <p class="text-slate-500 mt-1">Interaktívny vizualizátor obecného rozpočtu (2022 - 2025)</p>
+            </div>
+            <div class="mt-4 md:mt-0 bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-100">
+                <i class="fas fa-check-circle mr-2"></i>Aktualizované 2025
+            </div>
+        </header>
+
+        <!-- KPI Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Príjmy -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100 border-l-4 border-l-emerald-500 flex flex-col justify-between h-full">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Celkové príjmy</p>
+                        <h2 class="text-3xl font-bold text-slate-900 mt-2">2 014 537 €</h2>
+                        <p class="text-xs text-slate-400 mt-1">Skutočnosť k 31.12.2025</p>
+                    </div>
+                    <div class="bg-emerald-100 p-3 rounded-full text-emerald-600">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+                <div class="h-12 w-full mt-auto">
+                    <canvas id="chartIncomes"></canvas>
+                </div>
+            </div>
+
+            <!-- Výdavky -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose-100 border-l-4 border-l-rose-500 flex flex-col justify-between h-full">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Celkové výdavky</p>
+                        <h2 class="text-3xl font-bold text-slate-900 mt-2">1 974 424 €</h2>
+                        <p class="text-xs text-slate-400 mt-1">Skutočnosť k 31.12.2025</p>
+                    </div>
+                    <div class="bg-rose-100 p-3 rounded-full text-rose-600">
+                        <i class="fas fa-arrow-up"></i>
+                    </div>
+                </div>
+                <div class="h-12 w-full mt-auto">
+                    <canvas id="chartExpenses"></canvas>
+                </div>
+            </div>
+
+            <!-- Prebytok a fondy -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-blue-100 border-l-4 border-l-blue-500 flex flex-col justify-between h-full">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Hospodárenie</p>
+                        <h2 class="text-3xl font-bold text-slate-900 mt-2">40 112 €</h2>
+                        <p class="text-xs text-slate-400 mt-1">Prebytok k 31.12.2025</p>
+                    </div>
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                </div>
+                <div class="h-12 w-full mt-auto">
+                    <canvas id="chartSurplus"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            
+            <!-- Analýza prevádzkových nákladov a infraštruktúry -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                    <i class="fas fa-lightbulb text-amber-400 mr-2"></i> Prevádzka a infraštruktúra (Výdavky)
+                </h3>
+                <p class="text-sm text-slate-500 mb-6">Analýza trendov kľúčových nákladov na chod obce.</p>
+                
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium text-slate-700">Odpadové hospodárstvo</span>
+                            <span class="font-bold">52 251 €</span>
+                        </div>
+                        <div class="h-32 w-full">
+                            <canvas id="chartWaste"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium text-slate-700">Verejné osvetlenie</span>
+                            <span class="font-bold">36 278 €</span>
+                        </div>
+                        <div class="h-32 w-full">
+                            <canvas id="chartLight"></canvas>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium text-slate-700">Základná škola s MŠ</span>
+                            <span class="font-bold">1 131 568 €</span>
+                        </div>
+                        <div class="h-32 w-full">
+                            <canvas id="chartSchool"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Daňové príjmy -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                    <i class="fas fa-coins text-emerald-500 mr-2"></i> Hlavné zdroje daňových príjmov
+                </h3>
+                <p class="text-sm text-slate-500 mb-6">Z čoho žije obec a aký je vývoj výberu poplatkov.</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm text-slate-500">Podielové dane</p>
+                            <p class="text-xl font-bold text-slate-800 mt-1">544 044 €</p>
+                        </div>
+                        <div class="h-32 w-full mt-4"><canvas id="chartTaxIncome"></canvas></div>
+                    </div>
+                    
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm text-slate-500">Daň z nehnuteľností</p>
+                            <p class="text-xl font-bold text-slate-800 mt-1">40 274 €</p>
+                        </div>
+                        <div class="h-32 w-full mt-4"><canvas id="chartTaxProperty"></canvas></div>
+                    </div>
+
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm text-slate-500">Poplatok za odpad</p>
+                            <p class="text-xl font-bold text-slate-800 mt-1">46 651 €</p>
+                        </div>
+                        <div class="h-32 w-full mt-4"><canvas id="chartTaxWaste"></canvas></div>
+                    </div>
+
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm text-slate-500">Admin. a správne poplatky</p>
+                            <p class="text-xl font-bold text-slate-800 mt-1">8 620 €</p>
+                        </div>
+                        <div class="h-32 w-full mt-4"><canvas id="chartTaxAdmin"></canvas></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Zostatok rezervného fondu chart -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-800 flex items-center">
+                        <i class="fas fa-piggy-bank text-indigo-500 mr-2"></i> Vývoj rezervného fondu
+                    </h3>
+                    <p class="text-sm text-slate-500 mt-1">Úspory obce slúžiace na krytie investícií a nečakaných výdavkov k 31.12.</p>
+                </div>
+                <div class="mt-4 md:mt-0 text-right">
+                    <p class="text-sm font-medium text-slate-500">Aktuálny zostatok (2025)</p>
+                    <p class="text-2xl font-bold text-indigo-600">106 043 €</p>
+                </div>
+            </div>
+            
+            <div class="w-full h-64">
+                <canvas id="chartReserveFund"></canvas>
+            </div>
+        </div>
+
+        <!-- Interaktívna kalkulačka opatrení 2030 -->
+        <div class="bg-slate-900 text-slate-100 p-6 md:p-8 rounded-2xl shadow-xl mt-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold flex items-center"><i class="fas fa-rocket text-indigo-400 mr-3"></i> Strategický rozvoj a opatrenia do r. 2030</h2>
+                <p class="text-slate-400 mt-2">Zakliknite plánované opatrenia a okamžite uvidíte ich odhadovaný finančný dopad na rozpočet obce v nasledujúcom kalendárnom roku.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Zoznam opatrení -->
+                <div class="lg:col-span-2 space-y-4">
+                    
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="20000" data-cost="10000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">1. Smart LED verejné osvetlenie s útlmom</h4>
+                            <p class="text-sm text-slate-400 mt-1">Prechodom na LED technológiu a znížením výkonu svietidiel (útlm) v čase od 23:00 do 04:00 klesne celková spotreba elektriny.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-down mr-1"></i>Úspora: ~20 000 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~10 000 €</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="10500" data-cost="15000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">2. Moderný zberný dvor a obecná kompostáreň</h4>
+                            <p class="text-sm text-slate-400 mt-1">Zavedenie váhy a evidencie odfiltruje cudzie firmy. Vlastná kompostáreň zníži hmotnosť skládkovaného odpadu.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-down mr-1"></i>Úspora: ~10 500 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~15 000 € (s dotáciou)</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="15000" data-cost="150000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">3. Rekonštrukcia obecnej chaty na prenájom</h4>
+                            <p class="text-sm text-slate-400 mt-1">Nájomný model komerčného objektu súkromnému prevádzkovateľovi za fixný mesačný nájom. Náklady znáša nájomca.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-up mr-1"></i>Príjem: ~15 000 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~150 000 €</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="5500" data-cost="5000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">4. FVE na školu so zdieľaním energie (EDC)</h4>
+                            <p class="text-sm text-slate-400 mt-1">Fotovoltika 40 kWp na priamu spotrebu školy a zdieľanie prebytkov pre obecný úrad (letné prázdniny, víkendy).</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-down mr-1"></i>Úspora: ~5 500 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~5 000 € (s dotáciou)</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="3000" data-cost="0">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">5. Občianske povolenky na výrub a čistenie</h4>
+                            <p class="text-sm text-slate-400 mt-1">Úspora na mzdách technických služieb, pohonných hmotách a odvoze biomasy prenesením prác na záujemcov z radov občanov.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-down mr-1"></i>Úspora: ~3 000 €/rok</span>
+                                <span class="text-slate-400 bg-slate-700 px-2 py-1 rounded"><i class="fas fa-check mr-1"></i>Bez počiatočnej investície</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="1500" data-cost="3000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">6. Transparentný dátový web a elektronizácia</h4>
+                            <p class="text-sm text-slate-400 mt-1">Zavedenie online formulárov a digitalizácia procesov. Úspora kancelárskeho materiálu a ručnej práce úradníkov.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-down mr-1"></i>Úspora: ~1 500 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~3 000 €</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="1000" data-cost="5000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">7. Cyklotrasy a turistické chodníky</h4>
+                            <p class="text-sm text-slate-400 mt-1">Zvýšený výber dane za ubytovanie od návštevníkov a sekundárny prínos z miestnych poplatkov za predajné miesta.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded"><i class="fas fa-arrow-up mr-1"></i>Príjem: ~1 000 €/rok</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: ~5 000 € (s dotáciou)</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="0" data-cost="100000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">8. Majetkovoprávne vysporiadanie ihriska (JPÚ)</h4>
+                            <p class="text-sm text-slate-400 mt-1">Scelenie rozdrobených parciel ako nevyhnutný nultý krok pre legálnu stavbu a odomknutie štátnych dotácií na športoviská.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-slate-400 bg-slate-700 px-2 py-1 rounded"><i class="fas fa-euro-sign mr-1"></i>Príjem: 0 €</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: 100 000 €</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="0" data-cost="10000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">9. Denný stacionár pre seniorov a ihrisko pre najmenších</h4>
+                            <p class="text-sm text-slate-400 mt-1">Denná starostlivosť o seniorov s dovozom stravy. Úľava pre rodiny pri zachovaní seniorov v domácom prostredí. Ihrisko pre najmenších v rovnakom areáli.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-slate-400 bg-slate-700 px-2 py-1 rounded"><i class="fas fa-euro-sign mr-1"></i>Príjem: 0 €</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: 10 000 € (s dotáciou)</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start p-4 bg-slate-800 rounded-xl border border-slate-700 cursor-pointer hover:border-indigo-500 transition-colors">
+                        <div class="flex-shrink-0 mt-1">
+                            <input type="checkbox" class="opatrenie-checkbox w-5 h-5 accent-indigo-500" data-benefit="0" data-cost="10000">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">10. Športové jazero (Prírodná zóna a klzisko)</h4>
+                            <p class="text-sm text-slate-400 mt-1">Úprava brehov, inštalácia lavičiek a mantinelov pre bezplatné zimné korčuľovanie bez vysokých prevádzkových nákladov.</p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
+                                <span class="text-slate-400 bg-slate-700 px-2 py-1 rounded"><i class="fas fa-euro-sign mr-1"></i>Príjem: 0 €</span>
+                                <span class="text-rose-400 bg-rose-400/10 px-2 py-1 rounded"><i class="fas fa-tools mr-1"></i>Investícia: 10 000 € (s dotáciou)</span>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+                
+                <!-- Summary Panel -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-8 bg-slate-800 p-6 rounded-xl border border-slate-700">
+                        <h3 class="text-lg font-bold mb-4 border-b border-slate-700 pb-2">Kalkulácia dopadov</h3>
+                        
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between items-center text-emerald-400 text-sm">
+                                <span>Nové ročné príjmy/úspory</span>
+                                <span id="calc-total-benefit" class="font-bold">+ 0 € / rok</span>
+                            </div>
+                            <div class="flex justify-between items-center text-rose-400 text-sm">
+                                <span>Jednorazové investície</span>
+                                <span id="calc-total-cost" class="font-bold">- 0 €</span>
+                            </div>
+                        </div>
+
+                        <!-- 1. ROK -->
+                        <div class="bg-slate-700/50 p-4 rounded-lg mb-4">
+                            <h4 class="text-xs font-semibold text-slate-300 mb-2 uppercase tracking-wide">Dopad na 1. rok</h4>
+                            <div class="flex justify-between items-center text-sm text-slate-400 mb-2">
+                                <span title="Základný ročný prebytok z r. 2025">Štandardný prebytok obce</span>
+                                <span>40 112 €</span>
+                            </div>
+                            <div class="flex justify-between items-end mt-2 pt-2 border-t border-slate-600">
+                                <span class="block text-sm text-slate-300">Výsledok 1. roka</span>
+                                <span id="calc-projected-1y" class="text-2xl font-bold text-emerald-400">40 112 €</span>
+                            </div>
+                        </div>
+
+                        <!-- 4 ROKY -->
+                        <div class="bg-slate-700/50 p-4 rounded-lg">
+                            <h4 class="text-xs font-semibold text-slate-300 mb-2 uppercase tracking-wide">Kumulatívny dopad (4 roky)</h4>
+                            <div class="flex justify-between items-center text-sm text-slate-400 mb-2">
+                                <span title="Kumulovaný prebytok (4 x 40 112 €)">Štandardný prebytok (4x)</span>
+                                <span>160 448 €</span>
+                            </div>
+                            <div class="flex justify-between items-end mt-2 pt-2 border-t border-slate-600">
+                                <span class="block text-sm text-slate-300">Výsledok za 4 roky</span>
+                                <span id="calc-projected-4y" class="text-2xl font-bold text-emerald-400">160 448 €</span>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-slate-500 mt-6 leading-relaxed">Poznámka: Jednorazové investičné náklady sa odrátavajú v prvom roku. Prínosy opatrení a štandardný prebytok sa v 4-ročnom horizonte kumulujú.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Globálne nastavenia pre Chart.js
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#94a3b8';
+        Chart.defaults.scale.grid.color = '#f1f5f9';
+
+        const years = ['2022', '2023', '2024', '2025'];
+
+        // Helper funkcia pre malé stĺpcové grafy (KPI karty)
+        const createSparkline = (id, data, color) => {
+            new Chart(document.getElementById(id), {
+                type: 'bar',
+                data: {
+                    labels: years,
+                    datasets: [{ data: data, backgroundColor: color, borderRadius: 4 }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false }, tooltip: { enabled: true } },
+                    scales: { x: { display: false }, y: { display: false, beginAtZero: true } }
+                }
+            });
+        };
+
+        // Helper funkcia pre čiarové grafy (Prevádzka a infraštruktúra)
+        const createLineChart = (id, data, color) => {
+            // Vypočítame minimum a maximum pre dynamickú os Y (+- 10% rozptyl)
+            const minVal = Math.min(...data);
+            const maxVal = Math.max(...data);
+            const yMin = minVal - (minVal * 0.10);
+            const yMax = maxVal + (maxVal * 0.10);
+
+            new Chart(document.getElementById(id), {
+                type: 'line',
+                data: {
+                    labels: years,
+                    datasets: [{ 
+                        data: data, 
+                        borderColor: color, 
+                        backgroundColor: color, 
+                        tension: 0.4, 
+                        borderWidth: 3, 
+                        pointRadius: 4,
+                        pointHoverRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: { 
+                        x: { grid: { display: false } }, 
+                        y: { 
+                            beginAtZero: false, 
+                            min: yMin,
+                            max: yMax,
+                            ticks: { maxTicksLimit: 5 } 
+                        } 
+                    }
+                }
+            });
+        };
+
+        // Helper funkcia pre stĺpcové grafy (Daňové príjmy)
+        const createBarChart = (id, data, color) => {
+            new Chart(document.getElementById(id), {
+                type: 'bar',
+                data: {
+                    labels: years,
+                    datasets: [{ data: data, backgroundColor: color, borderRadius: 4 }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { maxTicksLimit: 5 } } }
+                }
+            });
+        };
+
+        // 1. KPI Karty (Malé stĺpcové grafy)
+        createSparkline('chartIncomes', [1293395, 1560669, 1714401, 2014537], '#34d399');
+        createSparkline('chartExpenses', [1261316, 1406229, 1708444, 1974424], '#fb7185');
+        createSparkline('chartSurplus', [32079, 154440, 16141, 40112], '#60a5fa');
+
+        // 2. Prevádzka a infraštruktúra (Čiarové grafy)
+        createLineChart('chartWaste', [45820, 49443, 66120, 52251], '#fbbf24');
+        createLineChart('chartLight', [18409, 37811, 38705, 36278], '#fbbf24');
+        createLineChart('chartSchool', [782448, 874972, 1003702, 1131568], '#fbbf24');
+
+        // 3. Hlavné zdroje daňových príjmov (Stĺpcové grafy)
+        createBarChart('chartTaxIncome', [599267, 640348, 686997, 544044], '#10b981');
+        createBarChart('chartTaxProperty', [18100, 18415, 18714, 40274], '#10b981');
+        createBarChart('chartTaxWaste', [26154, 26087, 34952, 46651], '#10b981');
+        createBarChart('chartTaxAdmin', [3290, 4336, 13557, 8620], '#10b981');
+
+        // 4. Vývoj rezervného fondu (Hlavný čiarový graf)
+        new Chart(document.getElementById('chartReserveFund'), {
+            type: 'line',
+            data: {
+                labels: years,
+                datasets: [{
+                    label: 'Zostatok rezervného fondu (€)',
+                    data: [117461, 142020, 173483, 106043],
+                    borderColor: '#6366f1',
+                    backgroundColor: 'rgba(99, 102, 241, 0.1)',
+                    borderWidth: 3,
+                    pointBackgroundColor: '#6366f1',
+                    pointRadius: 5,
+                    pointHoverRadius: 7,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { grid: { display: false } },
+                    y: { beginAtZero: true }
+                }
+            }
+        });
+
+        // --- Kalkulačka opatrení ---
+        const checkboxes = document.querySelectorAll('.opatrenie-checkbox');
+        const elTotalBenefit = document.getElementById('calc-total-benefit');
+        const elTotalCost = document.getElementById('calc-total-cost');
+        const elProjected1y = document.getElementById('calc-projected-1y');
+        const elProjected4y = document.getElementById('calc-projected-4y');
+        
+        // Základný prebytok z roku 2025
+        const baseSurplus = 40112;
+
+        function updateCalculator() {
+            let totalBenefit = 0;
+            let totalCost = 0;
+
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    totalBenefit += parseInt(cb.dataset.benefit);
+                    totalCost += parseInt(cb.dataset.cost);
+                }
+            });
+
+            // Prepočty na 1 rok a 4 roky
+            const projected1y = baseSurplus + totalBenefit - totalCost;
+            const projected4y = (baseSurplus * 4) + (totalBenefit * 4) - totalCost;
+
+            // Formátovanie čísel
+            const formatCurrency = (val) => new Intl.NumberFormat('sk-SK').format(val) + ' €';
+
+            elTotalBenefit.innerText = '+ ' + formatCurrency(totalBenefit) + ' / rok';
+            elTotalCost.innerText = '- ' + formatCurrency(totalCost);
+            elProjected1y.innerText = formatCurrency(projected1y);
+            elProjected4y.innerText = formatCurrency(projected4y);
+            
+            // Farba výsledku 1. roka
+            if(projected1y >= 0) {
+                elProjected1y.classList.remove('text-rose-400');
+                elProjected1y.classList.add('text-emerald-400');
+            } else {
+                elProjected1y.classList.remove('text-emerald-400');
+                elProjected1y.classList.add('text-rose-400');
+            }
+
+            // Farba výsledku za 4 roky
+            if(projected4y >= 0) {
+                elProjected4y.classList.remove('text-rose-400');
+                elProjected4y.classList.add('text-emerald-400');
+            } else {
+                elProjected4y.classList.remove('text-emerald-400');
+                elProjected4y.classList.add('text-rose-400');
+            }
+        }
+
+        checkboxes.forEach(cb => cb.addEventListener('change', updateCalculator));
+    </script>
+</body>
+</html>
