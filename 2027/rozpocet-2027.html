@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rozpočet obce Brezovica 2027 – Kompletný transparentný prehľad výdavkov</title>
+  <meta name="description" content="Podrobná občianska analýza návrhu výdavkovej časti rozpočtu obce Brezovica na rok 2027 s výhľadom na roky 2028–2029. Prečerpania 2026, nárasty 2027, 1,3-miliónová vratka a otázky pre obecné zastupiteľstvo." />
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #eef3f8;
+      --text: #141e28;
+      --muted: #526273;
+      --border: #d8e1eb;
+      --primary: #0f4c81;
+      --primary-dark: #092f52;
+      --primary-light: #e8f2fc;
+      --danger: #c62828;
+      --danger-bg: #fdecec;
+      --warn: #b45309;
+      --warn-bg: #fef3e2;
+      --ok: #1b6e44;
+      --ok-bg: #e6f5ed;
+      --info: #1d4ed8;
+      --info-bg: #e9f0ff;
+      --purple: #6d28d9;
+      --purple-bg: #f3ecff;
+      --shadow: 0 2px 12px rgba(15, 35, 55, 0.06);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    /* Hero */
+    header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, #155790 100%);
+      color: #fff;
+      padding: 2.5rem 1.25rem 2.1rem;
+      border-bottom: 4px solid #f59e0b;
+    }
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.26);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .pill.pill-accent {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.55);
+      color: #fef3c7;
+    }
+    header h1 {
+      margin: 0 0 0.55rem;
+      font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+      line-height: 1.18;
+    }
+    header p.subtitle {
+      margin: 0;
+      max-width: 820px;
+      color: rgba(255,255,255,0.9);
+      font-size: 1.01rem;
+    }
+    .print-btn {
+      background: #fff;
+      color: var(--primary);
+      border: none;
+      padding: 0.48rem 0.95rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .print-btn:hover { background: var(--primary-light); }
+
+    /* Sticky Nav */
+    nav.toc {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav.toc .nav-inner {
+      display: flex;
+      gap: 0.25rem;
+      overflow-x: auto;
+      padding: 0.6rem 0;
+      scrollbar-width: none;
+    }
+    nav.toc a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.87rem;
+      padding: 0.42rem 0.82rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    nav.toc a:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    main { padding: 2rem 0 3.5rem; }
+    section { margin-bottom: 2.9rem; scroll-margin-top: 4.5rem; }
+    h2 {
+      font-size: 1.45rem;
+      margin: 0 0 0.35rem;
+      color: var(--text);
+    }
+    .section-desc {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      max-width: 860px;
+    }
+
+    /* Coverage Notice */
+    .notice {
+      background: var(--primary-light);
+      border: 1px solid #bfd7ef;
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.2rem;
+      margin-bottom: 2rem;
+      font-size: 0.91rem;
+    }
+    .notice strong { color: var(--primary-dark); }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 1rem;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kpi-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .kpi-value {
+      font-size: 1.62rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.15;
+    }
+    .kpi-delta {
+      margin-top: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      padding: 0.22rem 0.55rem;
+      border-radius: 6px;
+      width: fit-content;
+    }
+    .delta-danger { background: var(--danger-bg); color: var(--danger); }
+    .delta-warn { background: var(--warn-bg); color: var(--warn); }
+    .delta-info { background: var(--info-bg); color: var(--info); }
+    .delta-purple { background: var(--purple-bg); color: var(--purple); }
+    .kpi-sub {
+      margin-top: 0.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Charts */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1.06rem;
+    }
+    .card-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 0 0 1.1rem;
+    }
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.68rem;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 148px 1fr 94px;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.84rem;
+    }
+    .bar-label { font-weight: 600; color: var(--text); }
+    .bar-track {
+      background: var(--surface-alt);
+      border-radius: 6px;
+      height: 22px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 6px;
+    }
+    .bar-fill.primary { background: #1e6aa8; }
+    .bar-fill.danger { background: #dc2626; }
+    .bar-fill.warn { background: #d97706; }
+    .bar-fill.purple { background: #7c3aed; }
+    .bar-fill.ok { background: #15803d; }
+    .bar-fill.muted { background: #7b8fa3; }
+    .bar-val {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Stacked bar for 3.103M capital budget */
+    .stacked-wrap { margin-top: 0.4rem; }
+    .stacked-bar {
+      display: flex;
+      height: 30px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 0.9rem;
+      border: 1px solid var(--border);
+    }
+    .stacked-seg { height: 100%; }
+    .legend {
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.84rem;
+    }
+    .legend-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .legend-left {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    /* Findings */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .filter-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 1.15rem;
+    }
+    .finding {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.68rem;
+    }
+    .finding.sev-crit { border-top-color: var(--danger); }
+    .finding.sev-high { border-top-color: #d97706; }
+    .finding.sev-2026 { border-top-color: var(--purple); }
+    .finding.sev-edu { border-top-color: var(--info); }
+    .finding-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+    .finding h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      line-height: 1.3;
+    }
+    .badge {
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .badge-crit { background: var(--danger-bg); color: var(--danger); }
+    .badge-high { background: var(--warn-bg); color: var(--warn); }
+    .badge-2026 { background: var(--purple-bg); color: var(--purple); }
+    .badge-edu { background: var(--info-bg); color: var(--info); }
+
+    .metric-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.85rem;
+      background: var(--surface-alt);
+      padding: 0.6rem 0.78rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+    }
+    .finding p { margin: 0; font-size: 0.91rem; color: #283542; }
+    .question-box {
+      margin-top: auto;
+      background: var(--primary-light);
+      border-left: 3px solid var(--primary);
+      padding: 0.62rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.86rem;
+    }
+    .question-box strong { color: var(--primary-dark); display: block; margin-bottom: 0.15rem; }
+
+    /* Table */
+    .table-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    .search-input, .select-input {
+      padding: 0.52rem 0.82rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      background: var(--surface);
+      color: var(--text);
+    }
+    .search-input { min-width: 250px; flex: 1; max-width: 380px; }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      min-width: 920px;
+    }
+    thead th {
+      background: #eaf0f6;
+      color: var(--text);
+      font-weight: 700;
+      text-align: right;
+      padding: 0.72rem 0.6rem;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+    thead th:first-child, thead th:nth-child(2) { text-align: left; }
+    tbody td {
+      padding: 0.58rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    tbody td:first-child { text-align: left; white-space: nowrap; font-weight: 600; color: var(--muted); }
+    tbody td:nth-child(2) { text-align: left; }
+    tbody tr:hover { background: #f8fbfe; }
+    tbody tr.group-row {
+      background: #e5eef7;
+      font-weight: 700;
+    }
+    tbody tr.group-row td:first-child { color: var(--primary-dark); }
+    tbody tr.highlight-row { background: #fffaf6; }
+    .tag-change {
+      display: inline-block;
+      padding: 0.14rem 0.45rem;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 0.77rem;
+      white-space: nowrap;
+    }
+    .up-high { background: var(--danger-bg); color: var(--danger); }
+    .up-med { background: var(--warn-bg); color: var(--warn); }
+    .up-2026 { background: var(--purple-bg); color: var(--purple); }
+    .down-ok { background: var(--ok-bg); color: var(--ok); }
+    .flat { background: var(--surface-alt); color: var(--muted); }
+
+    /* Checklist */
+    .checklist-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    .reset-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .reset-btn:hover { border-color: var(--danger); color: var(--danger); }
+    .checklist { display: grid; gap: 0.62rem; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .check-item:hover { background: #fafcff; }
+    .check-item input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+    .check-item.checked {
+      background: var(--ok-bg);
+      border-color: #b7e4cc;
+    }
+    .check-item.checked span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 640px) {
+      .bar-row { grid-template-columns: 112px 1fr 78px; font-size: 0.78rem; }
+      .findings-grid, .charts-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      nav.toc, .filter-bar, .table-controls, .print-btn, .reset-btn { display: none !important; }
+      body { background: #fff; font-size: 10.5pt; }
+      header { background: #0f4c81 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .card, .finding, .kpi-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="hero-top">
+      <div class="pill-group">
+        <span class="pill">Obec Brezovica • Verejná kontrola rozpočtu</span>
+        <span class="pill pill-accent">Kompletná revízia výdavkov</span>
+      </div>
+      <button class="print-btn" onclick="window.print()">Vytlačiť / Uložiť PDF</button>
+    </div>
+    <h1>Návrh rozpočtu na rok 2027 (výhľad 2028–2029)</h1>
+    <p class="subtitle">
+      Detailný a transparentný prehľad výdavkovej časti rozpočtu pre obyvateľov a poslancov OZ.
+      Rozklad investícií vrátane 1,3-miliónovej vratky, audit prečerpaní z roku 2026 a konkrétne otázky pred hlasovaním.
+    </p>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Navigácia">
+  <div class="container nav-inner">
+    <a href="#prehlad">Kľúčové čísla</a>
+    <a href="#grafy">Grafy a rozpady</a>
+    <a href="#zistenia">10 kľúčových zistení</a>
+    <a href="#tabulka">Kompletná tabuľka výdavkov</a>
+    <a href="#otazky">Otázky pre OZ</a>
+  </div>
+</nav>
+
+<main class="container">
+
+  <div class="notice">
+    <strong>Rozsah a presnosť pokrytia dát:</strong>
+    Analýza pokrýva <strong>100 % mzdových výdavkov (610)</strong>, <strong>100 % kapitálových investícií (710)</strong> a <strong>87,6 % celej prevádzky obce (630)</strong> po jednotlivých riadkoch (riadky 1–489 a 580–724).
+    Jedinou nerozčlenenou časťou sú riadky 490–579 (<em>Zdravotníctvo 07.x, Šport 08.1, Kultúra 08.2</em>), pri ktorých však z celkových súčtov vieme presne na euro aj ich spoločný objem: <strong>36 900 €</strong> v prevádzke + <strong>16 900 €</strong> v dotáciách = <strong>53 800 €</strong> (v 2028 takmer zhodne 52 250 €). Všetky najväčšie rozpočtové skoky tak máme identifikované presne po riadkoch.
+  </div>
+
+  <!-- 1. KPI PREHĽAD -->
+  <section id="prehlad">
+    <h2>Kľúčové čísla návrhu na rok 2027</h2>
+    <p class="section-desc">Päť najdôležitejších ukazovateľov, ktoré ukazujú skutočný stav obecných financií za fasádou 5-miliónového rozpočtu.</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Bežné výdavky – Obec (bez ZŠ)</div>
+        <div class="kpi-value">641 312 €</div>
+        <span class="kpi-delta delta-danger">+16,0 % vs. 1. rozp. 2026</span>
+        <div class="kpi-sub">+55 066 € (+9,4 %) vs. predpoklad 2026 • +87 824 € oproti vlastnému výhľadu spred roka. Bežný prebytok len 18 000 €.</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Vratka dotácie EF (r. 440)</div>
+        <div class="kpi-value">1 308 094 €</div>
+        <span class="kpi-delta delta-danger">44 % z 2,97 mil. € dotácie</span>
+        <div class="kpi-sub">Z investičného balíka 3,103 mil. € tvorí vyše 1,3 mil. € položka „719014 Vratky“. V 2026 sa minulo 0 €!</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Mzdy a odvody OcÚ (610 + 620)</div>
+        <div class="kpi-value">286 155 €</div>
+        <span class="kpi-delta delta-danger">+52 897 € (+22,7 % r/r)</span>
+        <div class="kpi-sub">Oproti roku 2024 rast o +40,3 %. Osobné príplatky vyskakujú z 31,8 tis. € na 55 000 € (+73 %).</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Cesty v bežnej prevádzke (04.5.1)</div>
+        <div class="kpi-value">66 068 €</div>
+        <span class="kpi-delta delta-warn">2× viac ako plán 2026 / 2028</span>
+        <div class="kpi-sub">V 2026 prečerpané z 30,5 tis. na 66,1 tis. € (+117 %). V 2027 ďalších 66 tis. € bez kapitálového rozpisu.</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Odpady (05.1.0) vs. poplatky</div>
+        <div class="kpi-value">69 920 €</div>
+        <span class="kpi-delta delta-purple">+23,4 % r/r • Odvoz +30 %</span>
+        <div class="kpi-sub">Odvoz rastie z 50 tis. na 65 tis. € (2029: 75 tis. €). Plánovaný výber poplatkov od občanov rastie o +18,4 %.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. GRAFY A ROZPADY -->
+  <section id="grafy">
+    <h2>Vizuálne rozpady a trendy</h2>
+    <p class="section-desc">Kde presne miznú peniaze v investíciách, čo vytvorilo 59-tisícovú „bublinu“ v prevádzke roku 2027 a ktoré položky úrad najviac prečerpal v roku 2026.</p>
+
+    <div class="charts-grid">
+
+      <div class="card">
+        <h3>Kam ide 3 103 000 € v investíciách (710) v roku 2027?</h3>
+        <p class="card-sub">100 % rozpad všetkých kapitálových výdavkov (v 2026 sa vyčerpalo len 18 087 €, t. j. 0,58 % plánu)</p>
+        <div class="stacked-wrap">
+          <div class="stacked-bar" aria-label="Štruktúra kapitálových výdavkov 2027">
+            <div class="stacked-seg" style="width:53.56%; background:#1e6aa8;" title="Splašková kanalizácia EF: 1 661 906 €"></div>
+            <div class="stacked-seg" style="width:42.16%; background:#dc2626;" title="Vratky EF: 1 308 094 €"></div>
+            <div class="stacked-seg" style="width:3.71%; background:#d97706;" title="Rezervný fond - kanalizácia: 115 000 €"></div>
+            <div class="stacked-seg" style="width:0.57%; background:#15803d;" title="Ostatné projekty: 18 000 €"></div>
+          </div>
+          <div class="legend">
+            <div class="legend-item">
+              <span class="legend-left"><span class="dot" style="background:#1e6aa8"></span>Splašková kanalizácia (dotácia EF, KZ 45)</span>
+              <strong>1 661 906 € (53,6 %)</strong>
+            </div>
+            <div class="legend-item">
+              <span class="legend-left"><span class="dot" style="background:#dc2626"></span>719014 Vratky dotácie EF (KZ 45)</span>
+              <strong style="color:var(--danger)">1 308 094 € (42,2 %)</strong>
+            </div>
+            <div class="legend-item">
+              <span class="legend-left"><span class="dot" style="background:#d97706"></span>Kanalizácia z rezervného fondu (Brezové 50 tis. + obec 65 tis.)</span>
+              <strong>115 000 € (3,7 %)</strong>
+            </div>
+            <div class="legend-item">
+              <span class="legend-left"><span class="dot" style="background:#15803d"></span>Ostatné (VO 10 tis., PD ZŠ 3,5 tis., odpady 2,5 tis., PD kan. 2 tis.)</span>
+              <strong>18 000 € (0,6 %)</strong>
+            </div>
+            <div class="legend-item" style="border-top:1px dashed var(--border); padding-top:0.45rem; color:var(--muted);">
+              <span>Rekonštrukcia ZŠ (v pláne 2026 bolo 50 000 €)</span>
+              <strong>0 € (zrušené)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Kde vzniká 58,6-tisícová „bublina“ v 630? (2027 vs. 2028)</h3>
+        <p class="card-sub">Prečo prevádzka klesá z 298 627 € (2027) na 240 056 € (2028) – najväčšie jednorazové rozdiely</p>
+        <div class="bar-list">
+          <div class="bar-row">
+            <span class="bar-label">04.5.1 Cesty a chodníky</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:100%"></div></div>
+            <span class="bar-val">-33 568 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">0111 Obecný úrad</span>
+            <div class="bar-track"><div class="bar-fill warn" style="width:24.7%"></div></div>
+            <span class="bar-val">-8 280 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">05.2.0 Kanalizácia (súťaže)</span>
+            <div class="bar-track"><div class="bar-fill warn" style="width:19.7%"></div></div>
+            <span class="bar-val">-6 600 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">09.5.0 Súťaže CVČ/ŠKD</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:14.9%"></div></div>
+            <span class="bar-val">-5 000 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">04.2.1 Záplavy / poľnoh.</span>
+            <div class="bar-track"><div class="bar-fill primary" style="width:10.4%"></div></div>
+            <span class="bar-val">-3 500 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">03.2.0 Požiarna ochrana</span>
+            <div class="bar-track"><div class="bar-fill primary" style="width:8.6%"></div></div>
+            <span class="bar-val">-2 900 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">08.4.0 Cintorín / DS</span>
+            <div class="bar-track"><div class="bar-fill muted" style="width:5.1%"></div></div>
+            <span class="bar-val">-1 700 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">05.1.0 Odpady (rast!)</span>
+            <div class="bar-track"><div class="bar-fill purple" style="width:14.9%"></div></div>
+            <span class="bar-val">+5 000 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Najväčšie prečerpania v roku 2026 (Plán vs. Predpoklad)</h3>
+        <p class="card-sub">Položky, kde obec v roku 2026 minula násobne viac než schválilo zastupiteľstvo</p>
+        <div class="bar-list">
+          <div class="bar-row">
+            <span class="bar-label">Výpočtová tech. OcÚ</span>
+            <div class="bar-track"><div class="bar-fill purple" style="width:100%"></div></div>
+            <span class="bar-val">15× (3 000 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Interiérové vyb. OcÚ</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:50%"></div></div>
+            <span class="bar-val">7,5× (6 000 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Údržba VO – rozvádzače</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:44.4%"></div></div>
+            <span class="bar-val">6,7× (10 000 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Reprezentačné OcÚ</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:33.3%"></div></div>
+            <span class="bar-val">5,0× (6 000 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Servis Ford / Kamiq</span>
+            <div class="bar-track"><div class="bar-fill warn" style="width:33.3%"></div></div>
+            <span class="bar-val">5,0× (2 500 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Oprava chodníkov, MK</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:25.2%"></div></div>
+            <span class="bar-val">3,8× (60 529 €)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Odmeny OcÚ (614)</span>
+            <div class="bar-track"><div class="bar-fill warn" style="width:13.3%"></div></div>
+            <span class="bar-val">2,0× (10 000 €)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Vývoj miezd, odvodov a prevádzky obce (2024–2029)</h3>
+        <p class="card-sub">Kým prevádzka (630) kolíše, mzdový balík (610+620) rastie trvalo nahor o vyše 82 tis. € od roku 2024</p>
+        <div class="bar-list">
+          <div class="bar-row">
+            <span class="bar-label">Mzdy+odv. 2024</span>
+            <div class="bar-track"><div class="bar-fill muted" style="width:69.7%"></div></div>
+            <span class="bar-val">203 958 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Mzdy+odv. 2025</span>
+            <div class="bar-track"><div class="bar-fill muted" style="width:78.5%"></div></div>
+            <span class="bar-val">229 908 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Mzdy+odv. P2026</span>
+            <div class="bar-track"><div class="bar-fill primary" style="width:79.7%"></div></div>
+            <span class="bar-val">233 259 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Mzdy+odv. 2027</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:97.7%"></div></div>
+            <span class="bar-val">286 155 €</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Mzdy+odv. 2029</span>
+            <div class="bar-track"><div class="bar-fill danger" style="width:100%"></div></div>
+            <span class="bar-val">292 788 €</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. 10 ZISTENÍ -->
+  <section id="zistenia">
+    <h2>10 kľúčových zistení a otáznych výdavkov</h2>
+    <p class="section-desc">Filtrujte zistenia podľa kategórie. Každý bod vychádza z konkrétneho čísla riadku v návrhu rozpočtu.</p>
+
+    <div class="filter-bar" role="group" aria-label="Filter zistení">
+      <button class="filter-btn active" data-filter="all">Všetky (10)</button>
+      <button class="filter-btn" data-filter="crit">Kritické (4)</button>
+      <button class="filter-btn" data-filter="high">Výrazné nárasty 2027 (2)</button>
+      <button class="filter-btn" data-filter="2026">Skoky v 2026 (2)</button>
+      <button class="filter-btn" data-filter="edu">Školstvo &amp; chyby (2)</button>
+    </div>
+
+    <div class="findings-grid" id="findingsGrid">
+
+      <article class="finding sev-crit" data-cat="crit">
+        <div class="finding-head">
+          <h3>1. „Vratka“ 1 308 094 € pri dotácii z EF a zmätok vodovod vs. kanalizácia</h3>
+          <span class="badge badge-crit">Kritické</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 436 Stavba:</strong> 1 661 906 €</span>
+          <span><strong>r. 440 Vratky:</strong> 1 308 094 €</span>
+          <span><strong>Čerpanie 2026:</strong> 0 €</span>
+        </div>
+        <p>
+          Dotácia 2 970 000 € z Environmentálneho fondu (v príjmoch uvedená ako <em>rozšírenie vodovodu</em>, vo výdavkoch pod <em>05.2.0 Splašková kanalizácia</em>) sa v roku 2026 vôbec nečerpala. Na rok 2027 je až <strong>44 % dotácie (1,308 mil. €)</strong> zaradených ako <em>719014 Vratky</em>, pričom obec pridáva <strong>115 000 €</strong> z rezervného fondu (+54 tis. € oproti plánu 2026).
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Prečo obec vracia 1,308 mil. € z dotácie EF (úspora vo verejnom obstarávaní alebo nestihnuté etapy?), aký je harmonogram stavby a prečo stúpa príspevok z rezervného fondu na 115 tis. €?
+        </div>
+      </article>
+
+      <article class="finding sev-crit" data-cat="crit">
+        <div class="finding-head">
+          <h3>2. Cesty a chodníky (04.5.1): 132 tis. € za 2 roky v bežnej prevádzke</h3>
+          <span class="badge badge-crit">Kritické</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 386 Opravy 2026:</strong> 16 tis. → 60,5 tis. €</span>
+          <span><strong>r. 380 Materiál 2027:</strong> 2,4 tis. → 20 tis. €</span>
+          <span><strong>2027 → 2028:</strong> 66,1 tis. → 32,5 tis. €</span>
+        </div>
+        <p>
+          Sekcia 04.5.1 vysvetľuje viac ako polovicu celej „bubliny“ v prevádzke (630). V roku 2026 obec prečerpala opravy chodníkov a MK z 16 000 € na <strong>60 529 €</strong>. Na rok 2027 žiada ďalších <strong>39 968 €</strong> na dodávateľské opravy, <strong>20 000 €</strong> na materiál (+746 %) a <strong>4 000 €</strong> na dopravné značenie (doteraz 0 €), kým kapitálové cesty sú 0 €.
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Ktoré konkrétne úseky MK a chodníkov sa z týchto 60,5 tis. € (2026) a 66 tis. € (2027) opravili/opravia a prečo nejdú cez kapitálový rozpočet?
+        </div>
+      </article>
+
+      <article class="finding sev-crit" data-cat="crit">
+        <div class="finding-head">
+          <h3>3. Mzdy a osobné príplatky na OcÚ: +52 897 € za jediný rok</h3>
+          <span class="badge badge-crit">Kritické</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 3 Platy:</strong> 123 tis. → 145 tis. € (+17,9 %)</span>
+          <span><strong>r. 6 Príplatky:</strong> 31,8 tis. → 55 tis. € (+73 %)</span>
+          <span><strong>r. 9 Odmeny 2026:</strong> 5 tis. → 10 tis. €</span>
+        </div>
+        <p>
+          Mzdový balík obce (610 + 620) stúpa z 233 259 € (P26) na <strong>286 155 € (+22,7 %)</strong>. Najotáznejší je osobný príplatok (612001): dva roky po sebe sa reálne vyčerpalo ~31 800 €, no na 2027 sa navrhuje <strong>55 000 €</strong> (23-tisícová rezerva) a na 2028–2029 až 57 000 €.
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Prijíma úrad nového zamestnanca, alebo prečo sa tarifné platy dvíhajú o 22 tis. € a osobné príplatky o 23 tis. € nad realitu rokov 2025–2026?
+        </div>
+      </article>
+
+      <article class="finding sev-crit" data-cat="crit">
+        <div class="finding-head">
+          <h3>4. Odpady (05.1.0): odvoz +30 % a tlak na vyššie poplatky pre občanov</h3>
+          <span class="badge badge-crit">Kritické</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 416 Odvoz:</strong> 50 tis. → 65 tis. € (+30 %)</span>
+          <span><strong>Výhľad 2029:</strong> 80 420 €</span>
+          <span><strong>Príjem poplatky:</strong> 49 tis. → 58 tis. € (+18,4 %)</span>
+        </div>
+        <p>
+          Celkové náklady na odpadové hospodárstvo rastú zo 46 906 € (2025) a 56 651 € (P26) na <strong>69 920 €</strong> v roku 2027 a 80 420 € v roku 2029. Na príjmovej strane obec počíta so zvýšením výberu poplatkov od občanov o +9 000 € (+18,4 %), napriek tomu ostane ~12-tisícový deficit.
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Aké zmluvné zdraženie odvozu stojí za 15-tisícovým skokom v 2027 a plánuje obec zvýšiť poplatok za TKO pre domácnosti? Aké kroky znížia množstvo zmesového odpadu?
+        </div>
+      </article>
+
+      <article class="finding sev-2026" data-cat="2026">
+        <div class="finding-head">
+          <h3>5. Výbuch výdavkov na OcÚ v 2026: reprezentačné 5×, interiér 7,5×, IT 15×</h3>
+          <span class="badge badge-2026">Skoky v 2026</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 71 Reprez.:</strong> 1,2 tis. → 6 000 €</span>
+          <span><strong>r. 58 Interiér:</strong> 800 → 6 tis. (2026) + 5 tis. (2027)</span>
+          <span><strong>r. 59 IT:</strong> 200 → 3 000 €</span>
+        </div>
+        <p>
+          V roku 2026 obec dramaticky prečerpala vnútorné výdavky úradu: reprezentačné (633016) vyskočilo z 527 € (2025) na <strong>6 000 €</strong>, interiérové vybavenie zhltne <strong>11 000 €</strong> za dva roky (2026+2027) a výpočtová technika stúpla z 200 € na <strong>3 000 €</strong>. Odmeny poslancov a komisií (r. 107) stúpli zo ~4 350 € na <strong>7 300 €</strong> (natrvalo 7 000 €).
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Na aké konkrétne akcie/nákupy išlo 6 000 € na reprezentačné a 11 000 € na interiérové vybavenie úradu? Prečo trvalo narástli odmeny komisií na 7 000 €?
+        </div>
+      </article>
+
+      <article class="finding sev-high" data-cat="high">
+        <div class="finding-head">
+          <h3>6. Autá, traktor, Spoločná úradovňa a členské príspevky (0111)</h3>
+          <span class="badge badge-high">Nárast 2027</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 85 Doprava OcÚ:</strong> 6,7 tis. → 12,2 tis. € (+83 %)</span>
+          <span><strong>r. 114 Spol. úrad.:</strong> 5,8 tis. → 12 tis. €</span>
+          <span><strong>r. 115 Členské:</strong> 3,5 tis. → 8 tis. €</span>
+        </div>
+        <p>
+          Prevádzka traktora a áut (634) prudko rastie: nafta do traktora skáče z 3 000 € na <strong>5 000 € (+67 %)</strong>, servis traktora na 2 855 € / 2 500 €, servis Ford/Kamiq v 2026 vyskočil z 500 € na <strong>2 500 €</strong>. Popritom za 3 roky stúpla Spoločná úradovňa o +106 %, členské príspevky (ZMOS, ZMOHO, RVC…) o +131 %, revízie/pranie (r. 98) v 2027 na <strong>3 000 € (+114 %)</strong> a advokát na <strong>3 000 €</strong>.
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Prečo náklady na palivo traktora rastú na 5 000–6 000 € ročne a aké združenia/faktúry stoja za zdvojnásobením členských príspevkov na 8 000 €?
+        </div>
+      </article>
+
+      <article class="finding sev-high" data-cat="high">
+        <div class="finding-head">
+          <h3>7. Jednorazové skoky v 2027: DHZ 2×, záplavy +96 %, nové VO 10 tis. €</h3>
+          <span class="badge badge-high">Nárast 2027</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 258 DHZ dotácia:</strong> 2,5 tis. → 5 000 €</span>
+          <span><strong>r. 366 Poľnoh./záplavy:</strong> 2,8 tis. → 5,5 tis. €</span>
+          <span><strong>r. 488 VO investícia:</strong> 10 000 €</span>
+        </div>
+        <p>
+          Transfer pre OZ DHZ Brezovica sa v roku 2027 jednorazovo zdvojnásobuje na <strong>5 000 €</strong> (v 2028 padá na 1 000 €), popri priamych výdavkoch obce 5 403 €. Výdavky na protizáplavový materiál a služby rastú o +96 % na <strong>5 500 €</strong> (v 2028 plán 25 000 € na odvodnenie). Pribúda aj <strong>10 000 €</strong> na nové verejné osvetlenie (pravdepodobne lokalita Brezové).
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Na aký konkrétny účel/projekt žiada DHZ v roku 2027 dvojnásobnú dotáciu 5 000 € a aký je rozsah nového VO za 10 000 €?
+        </div>
+      </article>
+
+      <article class="finding sev-2026" data-cat="2026">
+        <div class="finding-head">
+          <h3>8. Nárazové prečerpania v teréne v 2026: VO, Verejná zeleň a Cintorín</h3>
+          <span class="badge badge-2026">Skoky v 2026</span>
+        </div>
+        <div class="metric-strip">
+          <span><strong>r. 482 VO rozvádzače:</strong> 1,5 tis. → 10 000 €</span>
+          <span><strong>r. 445 Rozvoj obcí:</strong> 1,8 tis. → 6 563 €</span>
+          <span><strong>r. 593 Cintorín/DS:</strong> 2,2 tis. → 6 074 €</span>
+        </div>
+        <p>
+          V roku 2026 obec výrazne prekročila rozpočet aj v terénnej údržbe: údržba VO rozvádzačov vyskočila z 1 500 € na <strong>10 000 €</strong> (hoci už v 2025 stála 22 582 €!), verejná zeleň a priestranstvá (06.2.0) narástli o +265 % a cintorín s domom smútku (08.4.0) o +182 % (materiál 3 300 €, preprava 1 525 €; aj v 2027 ostáva materiál na 2 000 €).
+        </p>
+        <div class="question-box">
+          <strong>Otázka pre OZ:</strong>
+          Prečo sa po 22,6 tis. € v roku 2025 minulo na rozvádzače VO ďalších 10 000 € v roku 2026 a čo tvorilo nečakané prečerpania na cintoríne a verejných priest
