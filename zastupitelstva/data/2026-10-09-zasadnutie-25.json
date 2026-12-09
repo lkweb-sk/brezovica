@@ -1,0 +1,226 @@
+{
+  "slug": "2026-10-09-zasadnutie-25",
+  "session_number": 25,
+  "date": "2026-10-09",
+  "date_formatted": "09. 10. 2026",
+  "term": "2022–2026",
+  "mayor": "Ing. Andrej Ujmiak",
+  "attendance": {
+    "present": 9,
+    "total": 9
+  },
+  "initiatives": {
+    "councilors": 2,
+    "councilors_note": "Merač rýchlosti, zberný dvor",
+    "mayor": 2,
+    "mayor_note": "Započítané len iniciatívy nad rámec zákonných povinností"
+  },
+  "top_points": [
+    {
+      "title": "Preplatenie dovolenky starostovi",
+      "summary": "Starosta si nechal na záver volebného obdobia preplatiť 30 dní nevyčerpanej dovolenky za roky 2025 a 2026, čo obecnú kasu stálo nemalé finančné prostriedky."
+    },
+    {
+      "title": "Predaj obecných pozemkov",
+      "summary": "Poslanci schválili predaj pozemkov pod garážami na ulici Vyšné Hrady žiadateľom za 80 €/m², aby mohli zlegalizovať svoje stavby."
+    },
+    {
+      "title": "Zámena a zisk budovy",
+      "summary": "Úspešná zámena majetku: Obec prenechala svoj podiel na budove píly súkromníkovi a na oplátku získala 100 % vlastníctvo budovy hasičskej zbrojnice bez finančného doplatku."
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "status": "procedura",
+      "status_label": "1–3",
+      "title": "Otvorenie zasadnutia a procedurálne body",
+      "resolutions": ["53/2026", "54/2026"],
+      "highlight": false,
+      "summary": "Keďže išlo o posledné rokovanie tohto volebného obdobia, začalo sa štátnou hymnou. Starosta určil zapisovateľku (Veronika Kaniková) a overovateľov (Ing. Lenka Hucíková a Samuel Kovalik). Následne poslanci jednohlasne schválili program rokovania.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Milan Lužbeťák, Miroslav Števaňák (obaja prišli neskôr)" }
+      }
+    },
+    {
+      "id": "item4",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "4. Kontrola plnenia úloh a digitalizácia kroniky (Uzn. č. 55/2026)",
+      "resolutions": ["55/2026"],
+      "highlight": false,
+      "summary": "Poslanci vzali na vedomie splnenie úloh z predošlého stretnutia. Starosta informoval, že zámer prenájmu strechy bol riadne zverejnený. Zároveň oznámil, že celá kronika obce bola úspešne zdigitalizovaná a je prístupná na obecnom úrade.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Milan Lužbeťák, Miroslav Števaňák" }
+      }
+    },
+    {
+      "id": "item5",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "5. Výročná správa o fungovaní ZŠ s MŠ (Uzn. č. 56/2026)",
+      "resolutions": ["56/2026"],
+      "highlight": false,
+      "summary": "Poslanci si prezreli a jednohlasne schválili výročnú správu o tom, ako naša škola a škôlka fungovali a aké dosiahli výsledky vo výchove a vzdelávaní v uplynulom školskom roku 2025/2026.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Milan Lužbeťák, Miroslav Števaňák" }
+      }
+    },
+    {
+      "id": "item6",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "6. Zmluva s mobilným operátorom na 10 rokov (Uzn. č. 57/2026)",
+      "resolutions": ["57/2026"],
+      "highlight": false,
+      "summary": "Definitívne schválenie prenájmu 15 m² plochy na streche a fasáde školy pre vysielač spoločnosti Orange Slovensko, a. s. Obec tým získa garantovaný nájom do rozpočtu vo výške 6 000 EUR ročne na obdobie najbližších 10 rokov (01. 11. 2026 – 31. 10. 2036).",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 1, "names": "Jozef Hajduk" },
+        "absent": { "count": 2, "names": "Milan Lužbeťák, Miroslav Števaňák" }
+      }
+    },
+    {
+      "id": "item7",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "7. Zámena a vysporiadanie vlastníctva budov (Uzn. č. 58/2026)",
+      "resolutions": ["58/2026"],
+      "highlight": false,
+      "summary": "V minulosti nastala pri predaji administratívna chyba, a tak obec nevlastnila budovu hasičskej zbrojnice v celosti. Obec odovzdala svoj 1/3 podiel na hale píly (súp. č. 430, hodnota 19 803,87 €) a na oplátku získala 2/3 podiel na budove hasičskej zbrojnice (súp. č. 404, hodnota 72 421,29 €). Obec tak získala zbrojnicu do 100 % vlastníctva bez finančného doplatku (rozdiel 52 617,42 € bol súkromníkom odpustený).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Milan Lužbeťák, Miroslav Števaňák" }
+      }
+    },
+    {
+      "id": "item8",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "8. Odpredaj pozemkov pod garážami občanom (Uzn. č. 59 a 60/2026)",
+      "resolutions": ["59/2026", "60/2026"],
+      "highlight": false,
+      "summary": "Po príchode chýbajúcich poslancov sa schválil odpredaj pozemkov pod garážami na Vyšných Hradoch žiadateľom (Jozef Turošák – 45 m² za 3 600 €, Milan Gasper – 32 m² za 2 560 €). Znalecký posudok určil cenu 42 €/m², po diskusii sa zastupiteľstvo zhodlo na cene 80 €/m². Tretia garáž (s obecným ratrakom) zostáva bez majiteľa.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 3, "names": "Jozef Hajduk, Marek Matuška, Miroslav Števaňák" }
+      }
+    },
+    {
+      "id": "item9",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "9. Schválenie Zmien Územného plánu obce (Uzn. č. 61 až 63/2026)",
+      "resolutions": ["61/2026", "62/2026", "63/2026"],
+      "highlight": false,
+      "summary": "Úspešné zavŕšenie procesu územného plánovania. Do Zmien a doplnkov č. 4 boli zapracované návrhy a žiadosti občanov. Po odsúhlasení dotknutými úradmi poslanci schválili VZN č. 3/2026, ktorým je nový územný plán záväzný.",
+      "votes": {
+        "for": { "count": 9, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" }
+      }
+    },
+    {
+      "id": "item10_1",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Výučba žiakov ZUŠ v Brezovici (Uzn. č. 64/2026)",
+      "resolutions": ["64/2026"],
+      "highlight": false,
+      "summary": "Iniciatíva starostu: Obec uzatvorila zmluvu o výpožičke priestorov v našej ZŠ pre Základnú umeleckú školu Trstená, aby rodičia nemuseli deti voziť do Trstenej a učiteľ mohol vyučovať priamo v Brezovici.",
+      "votes": {
+        "for": { "count": 9, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" }
+      }
+    },
+    {
+      "id": "item10_2",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Umiestnenie DPD boxu v obci (Uzn. č. 65/2026)",
+      "resolutions": ["65/2026"],
+      "highlight": false,
+      "summary": "Poslanci schválili zámer prenájmu pozemku (0,66 m²) pre spoločnosť Direct Parcel Distribution SK za 30 EUR ročne od 1. 1. 2027 na dobu neurčitú. Nový samoobslužný DPD box má byť umiestnený vedľa boxu SPS.",
+      "votes": {
+        "for": { "count": 9, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" }
+      }
+    },
+    {
+      "id": "item10_3",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Mimoriadna dotácia pre FK Oravan (Uzn. č. 66/2026)",
+      "resolutions": ["66/2026"],
+      "highlight": false,
+      "summary": "Futbalový klub požiadal obec o dofinancovanie vo výške 2 450 EUR kvôli zvýšeným nákladom na dopravu a poplatkom zväzu (celková ročná dotácia v roku 2026 dosiahla 14 450 EUR). Pred hlasovaním prebehla dlhá diskusia o hospodárení klubu a potrebe väčšieho zapájania sa do spoločenského života v obci.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 2, "names": "Peter Hucík, Ing. Lenka Hucíková" }
+      }
+    },
+    {
+      "id": "item10_4",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Preplatenie 30 dní dovolenky starostovi (Uzn. č. 67/2026)",
+      "resolutions": ["67/2026"],
+      "highlight": true,
+      "summary": "Iniciatíva starostu: Starosta obce na záver volebného obdobia predniesol žiadosť o preplatenie 30 dní nevyčerpanej dovolenky za roky 2025 a 2026 z dôvodu jej nemožnosti prenosu do nového funkčného obdobia. Zastupiteľstvo mu finančnú náhradu jednohlasne schválilo.",
+      "votes": {
+        "for": { "count": 9, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" }
+      }
+    },
+    {
+      "id": "item10_5",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "10. Úpravy rozpočtu na konci roka (Uzn. č. 67/2026 – rozpočtové opatrenia)",
+      "resolutions": ["67/2026"],
+      "highlight": false,
+      "summary": "Poslanci vzali na vedomie posledné technické úpravy v obecnom rozpočte – Rozpočtové opatrenia č. 10/2026 a č. 11/2026.",
+      "votes": {
+        "for": { "count": 9, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Juraj Juriňák, Samuel Kovalik, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" }
+      }
+    },
+    {
+      "id": "item10_6",
+      "status": "diskusia",
+      "status_label": "DISKUSIA",
+      "title": "10. Zberný dvor, rýchlosť v obci a zvýšenie poplatkov za smeti",
+      "resolutions": [],
+      "highlight": false,
+      "summary": "V rámci bodu Rôzne odzneli kľúčové témy pre ďalšie obdobie:",
+      "bullets": [
+        "Iniciatíva poslanca (Marek Matuška): Otvoril otázku budúceho umiestnenia riadneho Zberného dvora v obci, ktorou sa má zaoberať nové zastupiteľstvo.",
+        "Iniciatíva poslanca (Peter Hucík): Navrhol osadiť tabuľu s meračom rýchlosti pri vjazde do Brezovice a zapracovať ju do rozpočtu na budúci rok.",
+        "Varovanie o poplatkoch za smeti: Starosta upozornil, že od 1. 1. 2027 sa výrazne zvýši cena za odvoz a likvidáciu odpadu (minimálna mzda, nafta, mechanicko-biologická úprava), čo sa pravdepodobne prejaví aj na poplatku pre občanov."
+      ],
+      "votes": {
+        "note": "Informatívne a diskusné príspevky bez hlasovania."
+      }
+    },
+    {
+      "id": "item11",
+      "status": "na_vedomie",
+      "status_label": "ZÁVER",
+      "title": "11. Ukončenie volebného obdobia 2022–2026",
+      "resolutions": [],
+      "highlight": false,
+      "summary": "Starosta obce poďakoval poslancom, hlavnému kontrolórovi a zamestnancom obce za 4 roky tímovej a konštruktívnej spolupráce a odovzdal poslancom ďakovné listy a pamätné plakety. Zasadnutie skončilo o 20:30 hod.",
+      "votes": {}
+    }
+  ],
+  "source_note": "Zdroj: Zápisnica z 25. zasadnutia obecného zastupiteľstva obce Brezovica zo dňa 09. 10. 2026 (podpísaná 12. 10. 2026). Zápis je spracovaný za účelom lepšej transparentnosti pre občanov."
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://www.zabrezovicu.sk/sitemap.xml

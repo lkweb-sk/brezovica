@@ -1,0 +1,147 @@
+{
+  "slug": "2026-09-03-zasadnutie-24",
+  "session_number": 24,
+  "date": "2026-09-03",
+  "date_formatted": "03. 09. 2026",
+  "term": "2022–2026",
+  "mayor": "Ing. Andrej Ujmiak",
+  "attendance": {
+    "present": 7,
+    "total": 9
+  },
+  "initiatives": {
+    "councilors": 0,
+    "councilors_note": "",
+    "mayor": 2,
+    "mayor_note": "Započítané len iniciatívy nad rámec zákonných povinností"
+  },
+  "top_points": [
+    {
+      "title": "Peniaze za vysielač",
+      "summary": "Mobilný operátor Orange si prenajme časť strechy na škole. Zmluva na 10 rokov prinesie do obecnej kasy slušných 6 000 eur ročne."
+    },
+    {
+      "title": "Koniec zmätku s majetkom",
+      "summary": "Hasičská zbrojnica bude konečne celá patriť obci. Zastupiteľstvo schválilo zámenu podielov, čím sa napravila administratívna chyba z minulosti bez akýchkoľvek doplatkov."
+    },
+    {
+      "title": "Pozemky od štátu",
+      "summary": "Starosta navrhol požiadať Slovenský pozemkový fond o bezplatný prevod štátnych pozemkov obci, najmä tých, kadiaľ má viesť pripravovaná cyklotrasa do Liesku."
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "status": "procedura",
+      "status_label": "1–3",
+      "title": "Otvorenie zasadnutia a procedurálne body",
+      "resolutions": ["44/2026", "45/2026"],
+      "highlight": false,
+      "summary": "Otvorenie zasadnutia starostom obce, určenie zapisovateľky (Veroniky Bumbákovej) a overovateľov zápisnice (Jaroslava Hajdúka a Petra Hucíka) – Uznesenie č. 44/2026. Následne sa jednohlasne schválil program rokovania (Uznesenie č. 45/2026).",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 3, "names": "Jozef Hajduk (prišiel neskôr), Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item4",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "4. Kontrola plnenia uznesení z minula (Uzn. č. 46/2026)",
+      "resolutions": ["46/2026"],
+      "highlight": false,
+      "summary": "Poslanci vzali na vedomie plnenie úloh z júna. Starosta informoval, že nákup plachtovej haly sa zrealizuje na jeseň a dotácie pre futbalový klub či autobus na vysviacku už boli vyplatené. Oznámil tiež, že pre jesenné voľby boli podané kandidátky: 1 záujemca o post starostu a 17 o post poslancov.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 3, "names": "Jozef Hajduk (prišiel po hlasovaní tohto bodu), Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item5",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "5. Zmluva s mobilným operátorom (Uzn. č. 47/2026)",
+      "resolutions": ["47/2026"],
+      "highlight": false,
+      "summary": "Spoločnosť Orange Slovensko si prenajme 15 metrov štvorcových na streche školy pre svoj vysielač. Zmluva sa uzatvára na 10 rokov (s možnosťou predĺženia). Tento obchod prinesie obci fixný nájom vo výške 6 000 EUR ročne. Poslanec Matuška sa uistil, že zariadenie nebude prekážať budúcemu zatepľovaniu budovy.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 1, "names": "Jozef Hajduk" },
+        "absent": { "count": 2, "names": "Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item6",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "6. Vysporiadanie vlastníctva hasičskej zbrojnice (Uzn. č. 48/2026)",
+      "resolutions": ["48/2026"],
+      "highlight": false,
+      "summary": "V minulosti sa v obci pri predaji udiala chyba v papieroch, kvôli ktorej nebola Hasičská zbrojnica výhradne v majetku obce, ale figurovala v spoluvlastníctve. Zastupiteľstvo tento problém vyriešilo tzv. zámenou majetku so súkromným vlastníkom (J. Hajdukom) tak, že obec získala 100 % vlastníctvo budovy hasičskej zbrojnice, a to úplne bez finančných doplatkov z obecnej kasy.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Juraj Juriňák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "did_not_vote": { "count": 1, "names": "Milan Lužbeťák" },
+        "absent": { "count": 2, "names": "Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item7",
+      "status": "diskusia",
+      "status_label": "DISKUSIA",
+      "title": "7. Odkúpenie pozemkov pod garážami (Ul. Vyšné Hrady)",
+      "resolutions": [],
+      "highlight": false,
+      "summary": "Miestni občania požiadali o odkúpenie obecných pozemkov pod ich existujúcimi garážami. Znalec stanovil cenu na 42 eur za meter štvorcový. Poslanci však tento bod zatiaľ neuzavreli, pretože chcú nájsť najlepšie využitie aj pre tretiu garáž, ktorá by mala ostať k dispozícii obci. Starosta bude so žiadateľmi ďalej rokovať.",
+      "votes": {
+        "note": "O tomto bode sa zatiaľ nehlasovalo. Presúva sa na ďalšie rokovanie."
+      }
+    },
+    {
+      "id": "item8",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "8. Schválenie zápisov do obecnej kroniky (Uzn. č. 49/2026)",
+      "resolutions": ["49/2026"],
+      "highlight": false,
+      "summary": "Poslanci si prečítali a oficiálne schválili texty, ktoré pribudnú do veľkej kroniky obce Brezovica za predchádzajúce roky (2023, 2024 a 2025).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item9a",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "9. Zmeny v obecnom rozpočte (Uzn. č. 50/2026)",
+      "resolutions": ["50/2026"],
+      "highlight": false,
+      "summary": "Poslanci zobrali na vedomie nevyhnutné presuny financií v rámci tohtoročného rozpočtu (Opatrenia č. 6 až 9/2026).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item9b",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Získanie pozemkov od štátu (Uzn. č. 51 a 52/2026)",
+      "resolutions": ["51/2026", "52/2026"],
+      "highlight": false,
+      "summary": "Iniciatíva starostu: Starosta navrhol, aby obec požiadala Slovenský pozemkový fond o prevod ôsmich štátnych parciel zadarmo, keďže už fungujú ako miestne cesty alebo na nich vznikne plánovaná cyklotrasa do Liesku. Ďalšiu parcelu v lokalite „Na vrchu“ (589 m²) sa obec pokúsi od štátu odkúpiť do svojho vlastníctva. Oba kroky boli jednohlasne schválené.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Juraj Juriňák, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Ing. Lenka Hucíková, Samuel Kovalik" }
+      }
+    }
+  ],
+  "source_note": "Zdroj: Zápisnica zo zasadnutia obecného zastupiteľstva obce Brezovica zo dňa 03. 09. 2026. Zápis je spracovaný za účelom lepšej transparentnosti pre občanov."
+}

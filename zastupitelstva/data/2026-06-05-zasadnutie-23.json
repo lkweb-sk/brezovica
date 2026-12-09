@@ -1,0 +1,250 @@
+{
+  "slug": "2026-06-05-zasadnutie-23",
+  "session_number": 23,
+  "date": "2026-06-05",
+  "date_formatted": "05. 06. 2026",
+  "term": "2022–2026",
+  "mayor": "Ing. Andrej Ujmiak",
+  "attendance": {
+    "present": 7,
+    "total": 9
+  },
+  "initiatives": {
+    "councilors": 3,
+    "councilors_note": "Príspevok na ŠKD, zmena VZN o nočnom kľude, návrh haly na zbernom dvore",
+    "mayor": 2,
+    "mayor_note": "Započítané len iniciatívy nad rámec zákonných povinností"
+  },
+  "top_points": [
+    {
+      "title": "Kanalizácia v obci",
+      "summary": "Starosta informoval poslancov o aktuálnom stave a prebiehajúcich prácach na kanalizácii v obci Brezovica."
+    },
+    {
+      "title": "Nákup plachtovej haly",
+      "summary": "Zastupiteľstvo schválilo nákup plachtovej haly na uskladnenie posypového materiálu a ďalších vecí v hodnote 4 000 EUR, na čo obec získala dotáciu 1 000 EUR od ŽSK."
+    },
+    {
+      "title": "Počty žiakov v ZŠ",
+      "summary": "Schválenie návrhu na nižší počet žiakov v V., VI. a IX. triede ZŠ v blížiacom sa školskom roku 2026/2027 v súlade so školským zákonom."
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "status": "procedura",
+      "status_label": "1–3",
+      "title": "Otvorenie zasadnutia a procedurálne body",
+      "resolutions": ["25/2026", "26/2026"],
+      "highlight": false,
+      "summary": "Otvorenie zasadnutia starostom obce, určenie zapisovateľa (Bc. Veronika Kaniková) a overovateľov zápisnice (Jaroslav Hajdúk a Miroslav Števaňák) – Uznesenie č. 25/2026. Následne prebehlo schválenie programu zasadnutia (Uznesenie č. 26/2026).",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 3, "names": "Juraj Juriňák, Samuel Kovalik, Jozef Hajduk" }
+      }
+    },
+    {
+      "id": "item4",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "4. Kontrola plnenia uznesení (Uzn. č. 27/2026)",
+      "resolutions": ["27/2026"],
+      "highlight": false,
+      "summary": "Poslanci vzali na vedomie plnenie úloh z predchádzajúceho stretnutia. Starosta informoval, že obec už podala žiadosti o dotácie na nákup traktora a obnovu mini ihriska, zatiaľ sa čaká na ich vyhodnotenie.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "did_not_vote": { "count": 1, "names": "Miroslav Števaňák" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item5",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "5. Plán práce hlavného kontrolóra (Uzn. č. 28/2026)",
+      "resolutions": ["28/2026"],
+      "highlight": false,
+      "summary": "Poslanci schválili harmonogram, čo a kedy bude hlavný kontrolór obce kontrolovať v druhom polroku 2026.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "did_not_vote": { "count": 1, "names": "Jozef Hajduk" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item6",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "6. Schválenie nižšieho počtu žiakov v ZŠ (Uzn. č. 29/2026)",
+      "resolutions": ["29/2026"],
+      "highlight": false,
+      "summary": "Zastupiteľstvo schválilo žiadosť školy na prevádzkovanie tried s menším počtom detí (5., 6. a 9. ročník). Dôležitou novinkou je nástup až 23 prvákov. Vznikne aj druhá trieda v školskom klube (družine). Iniciatíva poslanca: Peter Hucík navrhol zvýšiť mesačný príspevok na školský klub detí pre viac tvorivých aktivít (vyžaduje zmenu VZN, iní poslanci s tým nesúhlasili).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item7",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "7. Noví členovia do Rady školy (Uzn. č. 30/2026 a 31/2026)",
+      "resolutions": ["30/2026", "31/2026"],
+      "highlight": false,
+      "summary": "Súčasnej rade školy končí obdobie. Podľa nových pravidiel sa mení počet členov na 10. Starosta odvolal doterajších zástupcov zriaďovateľa (obce) a znovu vymenoval osvedčenú trojicu poslancov: Jaroslava Hajdúka, Petra Hucíka a Ing. Lenku Hucíkovú.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item8",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "8. Výsledok hospodárenia za minulý rok (Uzn. č. 32/2026 a 33/2026)",
+      "resolutions": ["32/2026", "33/2026"],
+      "highlight": false,
+      "summary": "Hodnotil sa záverečný účet za rok 2025. Hlavný kontrolór potvrdil, že všetko je v poriadku. Obec ukončila rok v pluse a takmer 13-tisíc eur presunula do svojho rezervného fondu pre budúce projekty.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item9",
+      "status": "na_vedomie",
+      "status_label": "NA VEDOMIE",
+      "title": "9. Konsolidovaná výročná správa (Uzn. č. 34/2026)",
+      "resolutions": ["34/2026"],
+      "highlight": false,
+      "summary": "Zastupiteľstvo preštudovalo rozsiahlu výročnú správu o stave financií obce a schválilo ju na vedomie.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item10",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "10. Pravidlá pre volebné plagáty (Uzn. č. 35/2026)",
+      "resolutions": ["35/2026"],
+      "highlight": false,
+      "summary": "Poslanci schválili nariadenie, ktoré presne určuje, kde si kandidáti počas budúcich volieb môžu v Brezovici legálne umiestniť plagáty, aby nevznikal neporiadok.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item11",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "11. Zmeny v poriadku a čistote obce (Uzn. č. 36/2026)",
+      "resolutions": ["36/2026"],
+      "highlight": false,
+      "summary": "Schválila sa úprava pravidiel chovu zvierat a čistenia ulíc. Iniciatíva poslancov: Zastupiteľstvo navrhlo a doplnilo do VZN o nočnom kľude dôležitú zmenu – akékoľvek hlasné podujatie po stanovenom čase bude musieť vopred písomne povoliť starosta obce.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 1, "names": "Ing. Lenka Hucíková" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item12",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "12. Zastrešenie posypového materiálu (Uzn. č. 37/2026)",
+      "resolutions": ["37/2026"],
+      "highlight": false,
+      "summary": "Skladovaný štrk so soľou na zimu často ničil mráz a dážď. Obec sa preto rozhodla kúpiť jednoduchú plachtovú halu. Náklady budú do 4 000 EUR, z čoho štvrtinu pokryje úspešná dotácia od župy. Iniciatíva poslanca: Marek Matuška počas diskusie navrhol radšej postaviť riadnu halu na zbernom dvore. Ostatní sa po debate o nákladoch zhodli na lacnejšej plachtovej alternatíve.",
+      "votes": {
+        "for": { "count": 4, "names": "Jaroslav Hajdúk, Jozef Hajduk, Ing. Lenka Hucíková, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "abstained": { "count": 3, "names": "Peter Hucík, Milan Lužbeťák, Marek Matuška" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item13",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "13. Dotácia pre futbalový klub (Uzn. č. 38/2026)",
+      "resolutions": ["38/2026"],
+      "highlight": false,
+      "summary": "FK Oravan Brezovica žiadal dotáciu pre svoju celoročnú prevádzku. Po úvodných 7-tisíc eurách im zastupiteľstvo odkleplo zvyšných 5 000 eur na jesennú a zimnú časť, aby klub mohol naplno fungovať.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item14",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "14. Zmeny v tohtoročnom rozpočte (Uzn. č. 39 a 40/2026)",
+      "resolutions": ["39/2026", "40/2026"],
+      "highlight": false,
+      "summary": "Poslanci zobrali na vedomie nutné administratívne presuny peňazí a schválili financovanie aktuálnych projektov vrátane obnovy mini ihriska a nákupu techniky pre údržbu obce.",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item16",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "16. Počet poslancov pre ďalšie voľby (Uzn. č. 41/2026)",
+      "resolutions": ["41/2026"],
+      "highlight": false,
+      "summary": "Mala Brezovica ostať pri deviatich poslancoch alebo ich znížiť na sedem? Po rozsiahlej diskusii ohľadom vhodného rozloženia síl sa rozhodlo, že si obec zachová doterajší formát – do volieb na roky 2026–2030 si budeme voliť opäť 9 zástupcov z jedného spoločného obvodu.",
+      "votes": {
+        "for": { "count": 6, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška" },
+        "against": { "count": 0, "names": "" },
+        "did_not_vote": { "count": 1, "names": "Miroslav Števaňák" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item17",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "17. Starosta zostáva na plný úväzok (Uzn. č. 42/2026)",
+      "resolutions": ["42/2026"],
+      "highlight": false,
+      "summary": "Vzhľadom na množstvo práce a bežiacich projektov sa zastupiteľstvo jednohlasne zhodlo, že na riadenie našej obce je pre ďalšie obdobie plne nevyhnutný starosta na celých osem hodín denne (plný pracovný úväzok).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    },
+    {
+      "id": "item18",
+      "status": "schvalene",
+      "status_label": "SCHVÁLENÉ",
+      "title": "18. Rôzne (Diakonská vysviacka, kostol a pozemky)",
+      "resolutions": ["43/2026"],
+      "highlight": false,
+      "summary": "Poslanci debatovali o prenájme strechy pre vysielač Orange za 6-tisíc eur ročne (rozhodne sa nabudúce). Diskutovalo sa o rýchlej oprave zatekajúcej strechy kostola a vysporiadavaní starých parciel po obci. Iniciatíva starostu: Starosta navrhol darovať vstupné z Dňa obce na podporu mládežníckeho futbalu a zaplatiť z rozpočtu autobus pre farníkov na diakonskú vysviacku nášho rodáka Jakuba Pakosa (obe iniciatívy boli schválené).",
+      "votes": {
+        "for": { "count": 7, "names": "Jaroslav Hajdúk, Jozef Hajduk, Peter Hucík, Ing. Lenka Hucíková, Milan Lužbeťák, Marek Matuška, Miroslav Števaňák" },
+        "against": { "count": 0, "names": "" },
+        "absent": { "count": 2, "names": "Juraj Juriňák, Samuel Kovalik" }
+      }
+    }
+  ],
+  "source_note": "Zdroj: Zápisnica zo zasadnutia obecného zastupiteľstva obce Brezovica zo dňa 05. 06. 2026. Zápis je spracovaný za účelom lepšej transparentnosti pre občanov."
+}
